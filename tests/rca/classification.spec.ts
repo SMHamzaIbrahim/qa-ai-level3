@@ -138,7 +138,9 @@ test('A captured public queue-full page is classified as a third-party dependenc
 });
 
 test('Product readiness distinguishes the public queue page from a loaded grid', async ({ page }) => {
-  await page.setContent('<main>This website is under heavy load (queue full).</main>');
+  await page.setContent(
+    '<main><p>This website is under heavy load (queue full).</p><p>This website is under heavy load (queue full).</p></main>',
+  );
   expect(await waitForProductGridOrQueueFull(page)).toBe(true);
 
   await page.setContent('<main><div class="features_items"><article>Loaded products</article></div></main>');

@@ -11,7 +11,7 @@
 - 24 prioritized scenarios are mapped in the [traceability matrix](./traceability.md).
 - 20 UI scenario IDs are implemented across 18 UI tests.
 - 8 API checks and 1 UI/API integration scenario are included.
-- The latest full regression completed 40/40 tests; the queue-full skip path is covered synthetically and was not triggered in that run.
+- The latest full regression completed 44/44 tests with retries disabled; the queue-full skip path is covered synthetically and was not triggered in that run.
 
 ## Slide 3 — Design
 
@@ -22,7 +22,7 @@
 
 ## Slide 4 — Verification and CI
 
-- Local full suite: 40/40 with retries disabled.
+- Local full suite: 44/44 with retries disabled.
 - [PR run #17](https://github.com/SMHamzaIbrahim/qa-ai-level3/actions/runs/44647344720), [manual run #14](https://github.com/SMHamzaIbrahim/qa-ai-level3/actions/runs/44640839153), [scheduled run #18](https://github.com/SMHamzaIbrahim/qa-ai-level3/actions/runs/44647813438), and post-merge [main runs #19](https://github.com/SMHamzaIbrahim/qa-ai-level3/actions/runs/44648398485) and [#21](https://github.com/SMHamzaIbrahim/qa-ai-level3/actions/runs/44651006158) each passed 40/40 and uploaded artifacts.
 - PR #20 failed 27/40; its 10 explicit API HTTP 403 response failures and 17 trace-backed UI response hypotheses were approved as third-party classifications. The traces do not establish why Cloudflare denied the UI requests. PRs #1, #2, and #3 are merged. Scheduled CI evidence is available.
 - Earlier failures and flaky runs remain disclosed in the [RCA evidence package](./rca-package.md).

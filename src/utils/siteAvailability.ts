@@ -10,5 +10,5 @@ export function isPublicSiteQueueFullText(text: string): boolean {
 export async function waitForProductGridOrQueueFull(page: Page): Promise<boolean> {
   const queueFullMessage = page.getByText(PUBLIC_SITE_QUEUE_FULL_PATTERN);
   await page.locator('.features_items').or(queueFullMessage).first().waitFor({ state: 'visible' });
-  return queueFullMessage.isVisible();
+  return queueFullMessage.first().isVisible();
 }

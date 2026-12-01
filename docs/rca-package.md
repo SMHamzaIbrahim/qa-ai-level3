@@ -47,7 +47,7 @@ The evidence supports a `THIRD_PARTY_DEPENDENCY` hypothesis at 0.85 confidence f
 
 ## Current limits
 
-- The latest local full suite was 40/40 with retries disabled. The queue-aware skip was not exercised because the target was available; its explicit-message detection is covered by a synthetic-page test. If activated in a future run, the scenario remains a skip, never a pass.
+- The latest local full suite was 44/44 with retries disabled. The queue-aware skip was not exercised because the target was available; its explicit-message detection, including duplicate matching messages, is covered by synthetic-page tests. If activated in a future run, the scenario remains a skip, never a pass. The linked 40/40 screenshot is earlier evidence and does not depict this 44-test run.
 - Run #4 is a 27-test run with 14 failures and 13 passes; it is distinct from manual run #10, which had 27 failed tests and 13 passes.
 - PR run #20's 10 explicit API HTTP 403 response failures and 17 trace-backed UI HTTP 403 hypotheses were approved as third-party response classifications. Do not infer why Cloudflare denied those requests.
 - PR run #17, manual run #14, scheduled run #18, and post-merge main runs #19 and #21 are clean CI evidence; PR #1, PR #2, and PR #3 are merged.
